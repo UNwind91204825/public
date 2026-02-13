@@ -1,0 +1,37 @@
+/*
+Theme Name: Twenty Twenty-Five Child
+Template: twentytwentyfive
+*/
+
+body{
+  -webkit-text-stroke: 2px black;
+  text-stroke: 2px black;
+  paint-order: stroke;
+}
+
+/* キャプションの親要素に position: relative; が設定されていることを確認 */
+/* 通常、MetaSliderはデフォルトで設定していることが多いです */
+
+/* .metaslider .caption-wrap, .metaslider .caption { */
+    /* position: absolute; */
+    /* top: 50%; 上端から50%の位置に移動 */
+    /* transform: translateY(-50%); 要素自体の高さの半分だけ上に移動させて中央揃えを実現 */
+    /* 他のスタイル設定（幅、テキスト揃えなど）も必要に応じて追加 */
+    /* width: 100%; 全幅を使用する場合 */
+    /* text-align: center; 水平方向の中央揃え */
+/* } */
+
+
+/* キャプションを中央に配置し、固定する */
+.metaslider .caption-wrap {
+    top: 50% !important;
+    bottom: auto !important;
+    transform: translateY(-50%) !important;
+    background: rgba(0, 0, 0, 0.5); /* 必要に応じて背景色を調整 */
+    padding: 10px;
+}
+
+/* キャプション内のテキストも中央に寄せたい場合 */
+.metaslider .caption {
+    text-align: center;
+}

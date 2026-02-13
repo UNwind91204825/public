@@ -1,0 +1,84 @@
+/* キャプションを中央に配置し、固定する */
+.metaslider .caption-wrap {
+    /* position: absolute !important;
+    top: 50% !important;
+    bottom: auto !important;
+    transform: translateY(-50%) !important;
+    background: rgba(0, 0, 0, 0.5); /* 必要に応じて背景色を調整 */
+    /* pointer-events: none;
+    padding: 10px;
+    z-index: 10 !important;  */
+}
+
+/* キャプション内のテキストも中央に寄せたい場合 */
+.metaslider .caption {
+    /* text-align: center;
+    z-index: 100 !important; */
+}
+
+.metaslider{
+  position: relative;
+}
+
+/* キャプションを固定 */
+.metaslider .caption-wrap {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 20px;
+  pointer-events: none;
+  z-index: 10;
+}
+
+/* スライドの影響を受けない */
+.metaslider .slides {
+  transform: none !important;
+}
+
+/* 固定キャプション */
+.metaslider-caption-fixed {
+    position: absolute !important;
+    top: 50% !important;
+    /* bottom: auto !important; */
+    transform: translateY(-50%) !important;
+    background: rgba(0, 0, 0, 0.5); /* 必要に応じて背景色を調整 */
+    color: white;
+    padding: 10px;
+    z-index: 10 !important;
+    font-size: 32px;
+    pointer-events: none;
+}
+
+/* スマホ調整 */
+@media (max-width: 768px) {
+  .metaslider-caption-fixed {
+    font-size: 14px;
+  }
+}
+/* キャプションのラッパーを固定 */
+.metaslider .caption-wrap {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+
+  transform: translateY(-50%);
+  z-index: 20;
+
+  opacity: 1 !important;   /* 常時表示 */
+  pointer-events: none;   /* 操作の邪魔をしない */
+}
+
+/* キャプション本体の見た目 */
+.metaslider .caption {
+  text-align: center;
+  margin: 0 auto;
+
+  color: #fff;
+  font-size: 28px;
+  font-weight: bold;
+
+  background: rgba(0,0,0,0.5);
+  padding: 15px 30px;
+  display: inline-block;
+}
